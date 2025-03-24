@@ -13,6 +13,7 @@
 ## Hazard Damage Multipliers  
 | Name | Explanation | Default Value | Observation |  
 | :------------------------------- | :-------------------------------------------------------------- | :------------: | :------------------ |  
+| **disable_burning**       | 	Disable burning. | false | —  |
 | **burning_damage_multiplier** | How much damage the character takes when burning (percentage). | 100 | — |  
 | **lava_damage_multiplier** | How much damage the character takes from lava (percentage). | 100 | — |  
 | **bad_gas_damage_multiplier** | How much damage the character takes from bad gas (percentage). | 100 | — |  
@@ -29,3 +30,8 @@
 | **disable_breath_heal** | Disables healing when breathing at the water surface. | false | — |  
 
 ---
+## Etc
+| Name | Explanation | Default Value |
+| :--------------------------- | :----------------------------------------------------------- | :------------: | 
+| **disable_damage**       | 	Disable damage. | false | — |  
+| **one_hit**       | The character die after being hit once. | false |   — |  
