@@ -8,6 +8,10 @@
 | **flying_enemy_damage_multiplier** | How much damage the character takes from flying enemies (percentage). | 100 | Includes Bullet Bills, Bokkends, Haunted Chairs, Spindrifts, Fly Guys, and Snufits. |  
 | **water_enemy_damage_multiplier** | How much damage the character takes from fish, sharks, clams, and eels (percentage). | 100 | — |  
 
+If the damage multiplier is set to 1000, the character will explode when git by the enemy.
+
+If the damage multiplier is set to -1, the enemy will die when character is hited.
+
 ---
 
 ## Hazard Damage Multipliers  
@@ -26,7 +30,7 @@
 | Name | Explanation | Default Value |
 | :--------------------------- | :----------------------------------------------------------- | :------------: | 
 | **disable_coin_heal** | Disables healing from coins. | false | — |  
-| **coin_heal_multiplier** | Adjusts healing from coins (percentage). | 0 | Can be negative, causing coins to deal damage instead of healing. |  
+| **coin_heal_multiplier** | Adjusts healing from coins (percentage). | 100 | Can be negative, causing coins to deal damage instead of healing. |  
 | **disable_breath_heal** | Disables healing when breathing at the water surface. | false | — |  
 
 ---
