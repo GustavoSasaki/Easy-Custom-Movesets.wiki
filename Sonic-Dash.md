@@ -27,11 +27,6 @@ While in the air, press B. You will quickly go to the ground and start charging 
 
 
 
-
-    cs.drop_dash_on = getNotNil(cs.drop_dash_on, "boolean", false)
-    cs.drop_dash_charge_vel = getNumberNotNil(cs.drop_dash_charge_vel, 90)
-    cs.drop_dash_gravity = getNumberNotNil(cs.drop_dash_gravity, 90)
-
 | Name | Explanation | Default Value |
 | :------------------------------- | :---------------------------------------------------------- | :------------: |
 | **drop_dash_on** | Enables the character to perform the drop dash. | false | 
