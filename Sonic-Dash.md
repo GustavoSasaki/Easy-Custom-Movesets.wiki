@@ -23,7 +23,9 @@ While not moving, press B + Z to start charging, release the button to start the
 # Drop Dash
 While in the air, press B. You will quickly go to the ground and start charging for an sonic dash.
 
-![drop_dash](https://github.com/user-attachments/assets/8421248b-00f6-434b-b9c1-d61abbb48487)
+![drop_dash2](https://github.com/user-attachments/assets/67791b84-a07b-47ee-8d69-92ae821698e6)
+
+
 
 
     cs.drop_dash_on = getNotNil(cs.drop_dash_on, "boolean", false)
