@@ -16,5 +16,22 @@ While not moving, press B + Z to start charging, release the button to start the
 
 | Name | Explanation | Default Value |
 | :------------------------------- | :---------------------------------------------------------- | :------------: |
-| **sonic_charge_dash_on** | Allows the character to perform the charge dash. | false | 
+| **sonic_charge_dash_on** | Enables the character to perform the charge dash. | false | 
 | sonic_charge_dash_max_vel      |  How much speed the character can store while charging.  |  130 |
+
+
+# Drop Dash
+While in the air, press B. You will quickly go to the ground and start charging for an sonic dash.
+
+![drop_dash](https://github.com/user-attachments/assets/8421248b-00f6-434b-b9c1-d61abbb48487)
+
+
+    cs.drop_dash_on = getNotNil(cs.drop_dash_on, "boolean", false)
+    cs.drop_dash_charge_vel = getNumberNotNil(cs.drop_dash_charge_vel, 90)
+    cs.drop_dash_gravity = getNumberNotNil(cs.drop_dash_gravity, 90)
+
+| Name | Explanation | Default Value |
+| :------------------------------- | :---------------------------------------------------------- | :------------: |
+| **drop_dash_on** | Enables the character to perform the drop dash. | false | 
+| drop_dash_charge_vel      |  The initial velocity stored when charging a drop dash (units).  |  90 |
+| drop_dash_gravity      |  	The downward velocity applied when descending to the ground from a drop dash (units).  |  90 |
