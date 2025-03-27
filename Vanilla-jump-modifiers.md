@@ -19,12 +19,3 @@ dive_max_velocity | Increases the maximum forward velocity cap for dives (percen
 dive_y_vel | Adds vertical velocity when diving (units). | 0 | Normally, diving gives no vertical velocity.
 long_jump_velocity_multiplier | Multiplier applied to current forward velocity when diving (percentage). | 100 | The default multiplier value is 1.5.
 long_jump_max_velocity | Increases the maximum forward velocity cap for long jumps (percentage). | 100 | —
-
-
-## Ground Pound
-Name | Explanation | Default Value | Observation
--- | -- | -- | --
-| ground_pound_antecipation_speed_up       | 	Increases the speed of the spinning animation of ground pound.  | no | `small`  Increases speed by 20% , `medium`  Increases speed by 25%, `fast` Increases speed by 80% and `immediately` skips animation|
-| ground_pound_gravity       |  Gravity effect when ground pounding (percentage).  | gravity (100) | —
-| ground_pound_max_y_vel       |  Increases the max Y velocity when ground pounding (percentage).  |  100 | —
-| ground_pound_shake       |  Increase camera shake when ground pounding (percentage).   |  100 | —
