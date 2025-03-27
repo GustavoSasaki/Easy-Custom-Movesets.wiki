@@ -17,7 +17,6 @@ While not moving, press B + Z to start charging, release the button to start the
 | Name | Explanation | Default Value |
 | :------------------------------- | :---------------------------------------------------------- | :------------: |
 | **sonic_charge_dash_on** | Enables the character to perform the charge dash. | false | 
-| sonic_charge_dash_max_vel      |  How much speed the character can store while charging.  |  130 |
 
 
 # Drop Dash
