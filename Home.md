@@ -28,3 +28,11 @@ For example, to add the move drop dash to Burger Man, add this to the file.
 
  [Here](https://github.com/GustavoSasaki/Easy-Custom-Movesets/commit/5092ebb5fc7240add49b0823b41b9da56a45a8f8#diff-0b5af3a80278f43c00a5c257a6f479581e4e82e3c5ab5a31a4bc34415554a1b5R453) is an commit witch I added turkey wario.
 
+## Adding compatibility Easy-Custom-Moveset to your mod
+Inside your main.lua, after _G.charSelect.character_add , you should change character stats by executing _G.customMoves.character_add.
+```
+_G.charSelect.character_add("Custom Model", {"Custom Model Description", "Custom Model Description"}, "Custom Model Creator", {r = 255, g = 200, b = 200}, E_MODEL_CUSTOM_MODEL, CT_MARIO, get_texture_info("custom-icon"))
+if _G.customMovesExists then
+    _G.customMoves.character_add({name="Custom Model",swimming_speed=500})
+end
+```
