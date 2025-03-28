@@ -1,6 +1,9 @@
 ## Long jump Triple Jump
 Execute an triple jump by pressing A without pressing Z after an long jump.
 
+![long_jump_triple_jump](https://github.com/user-attachments/assets/1ba492c9-8204-4c56-9c6e-9ffac578f43f)
+
+
 Name | Explanation | Default Value | Observation
 -- | -- | -- | --
 | long_jump_triple_jump_on       | 	Enables long jump triple jump  | false |  |
@@ -10,6 +13,9 @@ Name | Explanation | Default Value | Observation
 
 ## Super Side Flip
 Execute an side flip with increase height and speed by executing an side flip after an long jump.
+
+![ssd](https://github.com/user-attachments/assets/33e6b96f-70c7-411a-a76b-793ac9e03639)
+
 
 Name | Explanation | Default Value | Observation
 -- | -- | -- | --
