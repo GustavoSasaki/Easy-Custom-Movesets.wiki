@@ -15,15 +15,15 @@ If the damage multiplier is set to -1, the enemy will die when character is hite
 ---
 
 ## Hazard Damage Multipliers  
-| Name | Explanation | Default Value | Observation |  
-| :------------------------------- | :-------------------------------------------------------------- | :------------: | :------------------ |  
-| **disable_fall_damage**       | 	Disable fall damage. | false | —  |
-| **disable_burning**       | 	Disable burning. | false | —  |
-| **burning_damage_multiplier** | How much damage the character takes when burning (percentage). | 100 | — |  
-| **lava_damage_multiplier** | How much damage the character takes from lava (percentage). | 100 | — |  
-| **bad_gas_damage_multiplier** | How much damage the character takes from bad gas (percentage). | 100 | — |  
-| **water_damage_multiplier** | How much damage the character takes when holding their breath underwater (percentage). | 100 | — |  
-| **snow_water_damage_multiplier** | How much damage the character takes when holding their breath in snow water (percentage). | 100 | — |  
+| Name | Explanation | Default Value 
+| :------------------------------- | :-------------------------------------------------------------- | :------------: | 
+| **disable_fall_damage**       | 	Disable fall damage. | false | 
+| **disable_burning**       | 	Disable burning. | false | 
+| **burning_damage_multiplier** | How much damage the character takes when burning (percentage). | 100 |  
+| **lava_damage_multiplier** | How much damage the character takes from lava (percentage). | 100 |  
+| **bad_gas_damage_multiplier** | How much damage the character takes from bad gas (percentage). | 100 |  
+| **water_damage_multiplier** | How much damage the character takes when holding their breath underwater (percentage). | 100 |   
+| **snow_water_damage_multiplier** | How much damage the character takes when holding their breath in snow water (percentage). | 100 |  
 
 ---
 
