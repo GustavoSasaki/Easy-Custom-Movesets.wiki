@@ -36,3 +36,5 @@ if _G.customMovesExists then
     _G.customMoves.character_add({name="Custom Model",swimming_speed=500})
 end
 ```
+
+For example, to add support to the Iono character mod, I added line 61-63 to the Iono main.lua [Here](https://drive.google.com/file/d/1iDUI6F45hVG3WOxtA0v9cLMkHl9laUra/view) .
