@@ -10,7 +10,7 @@ back_flip_strength | Increases the height of backflips (percentage). | 100 | —
 side_flip_strength | Increases the height of side flips (percentage). | 100 | —
 long_jump_strength | Increases the height of long jumps (percentage). | 100 | —
 kick_jump_strength | Increases the height of kick jumps (percentage). | 100 | —
-disable_double_jump |  Disables the standard double jump. | false | —
+disable_double_jump |  Disables the standard double jump. | false | Some moves (such as in-air jumps) can make double jumping awkward to time correctly. Disabling it can help.
 
 ## Dive &amp; Long Jump Modifiers
 Name | Explanation | Default Value | Observation
