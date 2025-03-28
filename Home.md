@@ -1,6 +1,6 @@
 This is an extension of Squishy6094 [character-select-coop](https://github.com/Squishy6094/character-select-coop).
 
-Its objective is to make easy to tweak the moveset of CS characters by simply editing a JSON-like file. You can increase gravity, change jump strength, walk speed, even explode on death.
+Its objective is to make easy to tweak the moveset of CS characters by editing a JSON-like file. You can increase gravity, change jump strength, walk speed, even explode on death.
 
 You can find examples in the [initial-characterstats-table.lua](https://github.com/GustavoSasaki/character-stats/blob/main/initial-characterstats-table.lua).
 
