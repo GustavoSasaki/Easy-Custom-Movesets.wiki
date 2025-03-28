@@ -7,3 +7,24 @@ You can find examples in the [initial-characterstats-table.lua](https://github.c
 ![glide_dive__opt](https://github.com/user-attachments/assets/9f76310d-03ed-4972-b2f5-ec494a4b01bc)
 ![jumpinifity_opt](https://github.com/user-attachments/assets/1e425bc3-fe6a-4cf2-ae86-78baef218472)
 ![super_side_flip_opt](https://github.com/user-attachments/assets/d2ab21ea-f44d-4ded-9a1e-a2868a1f88ef)
+
+
+## How to Install
+- Download the character-select-coop ZIP file from [releases](https://github.com/Squishy6094/character-select-coop/releases) and unzip into mod folder
+- Download the easy-custom-movesets ZIP file from [releases](https://github.com/GustavoSasaki/character-stats/releases) and unzip into mod folder
+- Optional (enable the use of saultube animation stats): Download the ZIP file from [Credits Jumping Animation](https://mods.sm64coopdx.com/threads/credits-jumping-animation.1959/#post-7532) and unzip into mod folder
+- Enable character-select-coop and easy-custom-movesets in sm64coopDX mod screen.
+
+## Adding/Editing movesets
+Go to [initial-characterstats-table.lua](https://github.com/GustavoSasaki/character-stats/blob/main/initial-characterstats-table.lua) file and add an new item with the name of your character and the stats you want.
+
+For example, to add the move drop dash to Burger Man, add this to the file. 
+```
+{
+    name = 'Burger Man',
+    drop_dash_on = true,
+}
+```
+
+ [Here](https://github.com/GustavoSasaki/Easy-Custom-Movesets/commit/5092ebb5fc7240add49b0823b41b9da56a45a8f8#diff-0b5af3a80278f43c00a5c257a6f479581e4e82e3c5ab5a31a4bc34415554a1b5R453) is an commit witch I added turkey wario.
+
