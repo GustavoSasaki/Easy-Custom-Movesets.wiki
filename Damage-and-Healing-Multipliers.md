@@ -17,6 +17,7 @@ If the damage multiplier is set to -1, the enemy will die when character is hite
 ## Hazard Damage Multipliers  
 | Name | Explanation | Default Value | Observation |  
 | :------------------------------- | :-------------------------------------------------------------- | :------------: | :------------------ |  
+| **disable_fall_damage**       | 	Disable fall damage. | false | —  |
 | **disable_burning**       | 	Disable burning. | false | —  |
 | **burning_damage_multiplier** | How much damage the character takes when burning (percentage). | 100 | — |  
 | **lava_damage_multiplier** | How much damage the character takes from lava (percentage). | 100 | — |  
@@ -37,5 +38,6 @@ If the damage multiplier is set to -1, the enemy will die when character is hite
 ## Etc
 | Name | Explanation | Default Value |
 | :--------------------------- | :----------------------------------------------------------- | :------------: | 
-| **disable_damage**       | 	Disable damage. | false | — |  
-| **one_hit**       | The character die after being hit once. | false |   — |  
+| **disable_damage**       | 	Disable damage. | false | 
+| one_hit       | The character die after being hit once. | false |  
+| explode_on_death       |  Creates a small explosion on death.| false |
